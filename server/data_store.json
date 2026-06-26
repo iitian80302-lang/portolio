@@ -1,0 +1,120 @@
+{
+  "projects": [
+    {
+      "id": "p1",
+      "title": "SUMIT OS v1",
+      "description": "Autonomous AI-Driven luxury OS Portfolio experience built with React, GSAP, and Node.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "GSAP",
+        "Express"
+      ],
+      "link": "https://sumitos.vercel.app",
+      "category": "Frontend",
+      "status": "FEATURED",
+      "order": 1
+    },
+    {
+      "title": "html ",
+      "description": "this is just for refer ",
+      "tags": [],
+      "link": "https://chatgpt.com/c/6a3cd44b-fc30-83ee-ac54-b215aaf72d33",
+      "category": "Frontend",
+      "status": "LIVE",
+      "order": 0,
+      "id": "proj_2isg4i141"
+    },
+    {
+      "title": "portfolio ",
+      "description": "this is for make it testing ",
+      "tags": [],
+      "link": "local",
+      "category": "Frontend",
+      "status": "IN DEVELOPMENT",
+      "order": 0,
+      "id": "proj_za0e1edxr"
+    }
+  ],
+  "skills": [
+    {
+      "name": "html",
+      "category": "Frontend",
+      "percentage": 90,
+      "level": "advanced ",
+      "id": "skill_q8nw0tcq2"
+    },
+    {
+      "name": "automation ",
+      "category": "Frontend",
+      "percentage": 90,
+      "level": "Expert",
+      "id": "skill_e056jv3ga"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "ecell",
+      "issuer": "turnip ",
+      "date": "2030",
+      "credentialUrl": "",
+      "image": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww%2Eturnip%2Eco%2Ein%2FCertificates%2FeAN2Bm%2F&urlhash=hJll&mt=VJ8uPX0nel6eHxc1CE4mEBjVMcTs33espjNoap7PhLuBasHPdvPN8zWBccavuGJ76E1kFJs9VloZHVYx98j2-O0xqSBj&isSdui=true",
+      "id": "cert_zyit3lvy4"
+    }
+  ],
+  "contacts": [],
+  "analytics": {
+    "page_views": {
+      "key": "page_views",
+      "count": 6,
+      "details": [
+        {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "timestamp": "2026-06-25T07:17:07.330Z"
+        },
+        {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "timestamp": "2026-06-25T07:36:33.735Z"
+        },
+        {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "timestamp": "2026-06-25T08:09:20.690Z"
+        },
+        {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "timestamp": "2026-06-25T08:10:06.951Z"
+        },
+        {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "timestamp": "2026-06-25T08:25:35.603Z"
+        },
+        {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "timestamp": "2026-06-25T08:25:38.514Z"
+        }
+      ]
+    },
+    "resume_downloads": {
+      "key": "resume_downloads",
+      "count": 2,
+      "details": [
+        {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "timestamp": "2026-06-25T07:18:46.052Z"
+        },
+        {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "timestamp": "2026-06-25T07:47:54.404Z"
+        }
+      ]
+    }
+  }
+}
